@@ -68,6 +68,13 @@ work, with the tool already open when you need it.
 | ![.env editor](docs/screenshots/env-editor.png) | ![Notes vault](docs/screenshots/notes-vault.png) |
 | `.env` with sensitive values masked | A notes library with search and links |
 
+**Docker commands**
+
+![Docker commands](docs/screenshots/docker-commands.png)
+
+The Commands tab with the Docker filter on: 116 commands, each with its exact command line and a
+Copy button, and a terminal one click away to run it.
+
 ## Requirements
 
 - Linux. The package is built and tested on Debian and Ubuntu (Linux Mint included).

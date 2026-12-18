@@ -65,6 +65,12 @@
 | ![محرر ‎.env](docs/screenshots/env-editor.png) | ![مكتبة الملاحظات](docs/screenshots/notes-vault.png) |
 | ملف ‎.env والقيم الحساسة متغطية | مكتبة ملاحظات ببحث وروابط |
 
+**أوامر Docker**
+
+![أوامر Docker](docs/screenshots/docker-commands.png)
+
+تاب الأوامر مفلتر على Docker: ١١٦ أمر، كل واحد بأمره الحرفي وزرار Copy، والطرفية على بعد ضغطة لتشغيله.
+
 ## المتطلبات
 
 - لينكس. الحزمة مبنية ومجرّبة على Debian وUbuntu (وLinux Mint معاهم).
