@@ -4,7 +4,7 @@
 
 A native DevOps IDE for Linux, built with Python, PyQt5 and QScintilla.
 
-One window holds the editor, the file tree, a real terminal, and 51 tool tabs for the work
+One window holds the editor, the file tree, a real terminal, and more than 50 tool tabs for the work
 around the code: containers, servers, databases, logs, secrets, diagrams and documents.
 It runs on the desktop, it does not need a browser, and nothing leaves the machine unless
 you ask it to.
